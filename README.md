@@ -1,1 +1,0 @@
-# Kirana-Kart-TKR
